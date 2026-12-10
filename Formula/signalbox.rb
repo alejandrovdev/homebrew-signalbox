@@ -2,8 +2,8 @@ class Signalbox < Formula
   desc "Lanes for parallel Claude Code sessions in git worktrees"
   homepage "https://github.com/alejandrovdev/signalbox"
   url "https://github.com/alejandrovdev/signalbox.git",
-      tag:      "v1.5.0",
-      revision: "b1cf420ac18c085b5b7d32c1e26f21723f6919fa"
+      tag:      "v1.6.0",
+      revision: "6beeeb3df8f74d056109f806fdf6d759898659e8"
   head "https://github.com/alejandrovdev/signalbox.git", branch: "main"
 
   depends_on "gh"
