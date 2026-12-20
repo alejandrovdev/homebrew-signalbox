@@ -5,6 +5,7 @@ class Signalbox < Formula
       tag:      "v1.6.0",
       revision: "6beeeb3df8f74d056109f806fdf6d759898659e8"
   head "https://github.com/alejandrovdev/signalbox.git", branch: "main"
+  deprecate! date: "2026-12-19", because: "is replaced by wyvern gargoyle"
 
   depends_on "gh"
   depends_on "git"
